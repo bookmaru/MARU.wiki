@@ -3,6 +3,8 @@
 ## ResponseMessage
 
 - ### 성공일 때
+
+```json
 {
     "status": 200,
     "message": "success",
@@ -16,6 +18,7 @@
             }
                   
 }
+```
 
 - 성공일 때 message는 "success"로 모두 통일 
 
