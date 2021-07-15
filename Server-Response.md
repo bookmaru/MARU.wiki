@@ -5,7 +5,6 @@
 ```json
 {
     "status": 200,
-    "message": "success",
     "data": {
         "MyGroup": [
             {
