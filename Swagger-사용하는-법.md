@@ -34,7 +34,8 @@ http://{{base_url}}/swagger-ui.html
 
 ## `Swagger에서 JWT 넣는 곳`
 
+<img width="1497" alt="스크린샷 2021-07-16 오후 2 45 06" src="https://user-images.githubusercontent.com/45676906/125898178-7a9be985-f2b2-4033-b0d3-93d1074f2248.png">
+
 <img width="671" alt="스크린샷 2021-07-16 오후 2 45 42" src="https://user-images.githubusercontent.com/45676906/125898169-cb83a873-d6f3-45b0-a61a-095e3abc862a.png">
 
-<img width="1497" alt="스크린샷 2021-07-16 오후 2 45 06" src="https://user-images.githubusercontent.com/45676906/125898178-7a9be985-f2b2-4033-b0d3-93d1074f2248.png">
 
