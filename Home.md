@@ -27,4 +27,4 @@
 
 ## `BookCase`
 
-- [나의 서재에 담은 토론방 조회]()
+- [나의 서재에 담은 토론방 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%EC%84%9C%EC%9E%AC%EC%97%90-%EB%8B%B4%EC%9D%80-%ED%86%A0%EB%A1%A0%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
