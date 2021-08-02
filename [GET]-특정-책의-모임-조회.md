@@ -4,6 +4,8 @@
 | GET    | /api/v2/group/book | 특정 책의 모임 조회 |
 
 
+<img width="388" alt="스크린샷 2021-08-02 오후 1 52 45" src="https://user-images.githubusercontent.com/45676906/127805935-6bc3557d-b44e-46b2-944d-2dc5871c20fd.png">
+
 ### ㅤ
 ## Request Header
 
