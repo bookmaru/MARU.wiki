@@ -4,6 +4,8 @@
 | GET    | /api/v2/group/new | 지금 새로 나온 모임 |
 
 
+<img width="283" alt="스크린샷 2021-08-02 오후 1 45 08" src="https://user-images.githubusercontent.com/45676906/127805381-1b2aff37-f7b3-4d72-904c-96ba18945048.png">
+
 
 ### ㅤ
 ## Request Header
