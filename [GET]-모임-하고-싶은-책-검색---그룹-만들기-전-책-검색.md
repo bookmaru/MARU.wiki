@@ -10,6 +10,15 @@
  
 </div>
 
+### ㅤ
+## Request Header
+
+```json
+{
+    "Content-Type": "application/json"
+}
+```
+
 
 <br> <br>
 
