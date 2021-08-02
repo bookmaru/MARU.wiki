@@ -3,6 +3,10 @@
 | ------ | ------------------------------------------- | --------- |
 | GET    | /api/v2/group/new/category | 모든 카테고리 별 새로 나온 모임 조회 |
 
+<br>
+
+<img width="378" alt="스크린샷 2021-08-02 오후 2 15 23" src="https://user-images.githubusercontent.com/45676906/127807508-120394cc-be9c-4aed-b9f3-feebda262fa1.png">
+
 
 
 ### ㅤ
