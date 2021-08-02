@@ -35,4 +35,4 @@
 ## `Search`
 
 - [토론하고 싶은 책 검색](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%ED%86%A0%EB%A1%A0-%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EC%B1%85-%EA%B2%80%EC%83%89)
-- [모임 하고 싶은 책 검색 + 그룹 만들기 전 책 검색]()
+- [모임 하고 싶은 책 검색 + 그룹 만들기 전 책 검색](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%AA%A8%EC%9E%84-%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EC%B1%85-%EA%B2%80%EC%83%89---%EA%B7%B8%EB%A3%B9-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%A0%84-%EC%B1%85-%EA%B2%80%EC%83%89)
