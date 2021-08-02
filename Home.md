@@ -21,4 +21,4 @@
 - [모든 카테고리 별 새로나온 모임 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%AA%A8%EB%93%A0-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%B3%84-%EC%83%88%EB%A1%9C-%EB%82%98%EC%98%A8-%EB%AA%A8%EC%9E%84-%EC%A1%B0%ED%9A%8C)
 - [특정 카테고리 별 새로나온 모임 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%ED%8A%B9%EC%A0%95-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%B3%84-%EC%83%88%EB%A1%9C%EB%82%98%EC%98%A8-%EB%AA%A8%EC%9E%84-%EC%A1%B0%ED%9A%8C)
 - [모임 참여 전 소개](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%AA%A8%EC%9E%84-%EC%B0%B8%EC%97%AC-%EC%A0%84-%EC%86%8C%EA%B0%9C)
-- [참여 중인 모임 조회]()
+- [참여 중인 모임 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EC%B0%B8%EC%97%AC-%EC%A4%91%EC%9D%B8-%EB%AA%A8%EC%9E%84-%EC%A1%B0%ED%9A%8C)
