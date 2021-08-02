@@ -1,0 +1,45 @@
+
+| 메소드 | 경로                                        | 설명      |
+| ------ | ------------------------------------------- | --------- |
+| GET    | /group/new/category/{category} | 특정 카테고리 별 새로나온 모임 조회 |
+
+<img width="334" alt="스크린샷 2021-08-02 오후 2 22 52" src="https://user-images.githubusercontent.com/45676906/127808157-e52ab2e8-c33f-48e4-a6b6-3f15456b21c7.png">
+
+
+### ㅤ
+## Request Header
+
+```json
+{
+    "Content-Type": "application/json",
+    "accessToken" : "JWT 토큰"
+}
+```
+
+
+#### ㅤ
+## Response
+
+### < Success >
+```json
+{
+    "status": 200,
+    "data": {
+        "groupsByCategory": [
+            {
+                "discussionGroupId": 39,
+                "description": "421412fdsafdfsf이거말야 이거거",
+                "createdAt": "2020-05-01",
+                "remainingDay": 2,
+                "title": "제목",
+                "image": "이미지주소",
+                "author": "저자",
+                "nickname": "규니니"
+            }
+        ]
+    }
+}
+```
+
+
+
