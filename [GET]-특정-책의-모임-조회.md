@@ -3,7 +3,6 @@
 | ------ | ------------------------------------------- | --------- |
 | GET    | /api/v2/group/book | 특정 책의 모임 조회 |
 
-<br> <br>
 
 ### ㅤ
 ## Request Header
@@ -14,6 +13,8 @@
     "accessToken" : "JWT 토큰"
 }
 ```
+
+<br> <br>
 
 ###
 ## QueryString 설명
