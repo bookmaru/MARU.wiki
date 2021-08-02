@@ -24,7 +24,9 @@
 | isbn     | 책 고유 번호        | ex): 12345                            |
 | page  | 페이지네이션 값 | ex): 0, 10, 20 ...                                |
 
-
+```
+{base_url}/group/book?isbn=12345&page=10
+```
 
 #### ㅤ
 ## Response
