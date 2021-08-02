@@ -3,7 +3,7 @@
 | ------ | ------------------------------------------- | --------- |
 | GET    | /group/done | 모임 참여 전 소개 |
 
-![스크린샷 2021-08-02 오후 2 29 29](https://user-images.githubusercontent.com/45676906/127808710-b2c8b300-18db-4b96-adce-12ac5a1163a6.png)
+<img width="224" alt="스크린샷 2021-08-02 오후 2 31 13" src="https://user-images.githubusercontent.com/45676906/127808845-62209e6d-46a5-4f71-a3f4-4ddb961765fe.png">
 
 
 ### ㅤ
