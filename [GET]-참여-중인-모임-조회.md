@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /group/done | 참여 중인 모임 조회 |
+| GET    | /group/doing | 참여 중인 모임 조회 |
 
 <img width="330" alt="스크린샷 2021-08-02 오후 2 36 50" src="https://user-images.githubusercontent.com/45676906/127809278-7e78f04a-10dd-4b0d-9574-33cb2abb91f3.png">
 
