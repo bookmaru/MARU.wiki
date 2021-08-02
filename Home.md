@@ -24,5 +24,5 @@
 
 ## `Group`
 
-- [토론방 퀴즈, 정답 조회]()
+- [토론방 퀴즈, 정답 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%ED%86%A0%EB%A1%A0%EB%B0%A9-%ED%80%B4%EC%A6%88,-%EC%A0%95%EB%8B%B5-%EC%A1%B0%ED%9A%8C)
 - [지금 새로 나온 모임]()
