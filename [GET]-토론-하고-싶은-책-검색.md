@@ -5,6 +5,14 @@
 
 <img width="516" alt="스크린샷 2021-08-02 오후 3 01 21" src="https://user-images.githubusercontent.com/45676906/127811460-b2562293-8e42-4460-a8c8-30629719e46c.png">
 
+### ㅤ
+## Request Header
+
+```json
+{
+    "Content-Type": "application/json"
+}
+```
 
 <br> <br>
 
