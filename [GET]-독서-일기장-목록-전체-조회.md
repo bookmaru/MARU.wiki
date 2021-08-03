@@ -29,20 +29,32 @@
     "data": {
         "diaries": [
             {
-                "id": 41,
-                "title": "수정"
+                "diaryId": 1,
+                "diaryTitle": "다이어리 제목1",
+                "createdAt": "2021-07-14",
+                "bookTitle": "책 제목",
+                "bookAuthor": "책 저자",
+                "bookImage": "image url"
             },
             {
-                "id": 43,
-                "title": "제목입니당"
+                "diaryId": 2,
+                "diaryTitle": "다이어리 제목2",
+                "createdAt": "2021-07-14",
+                "bookTitle": "책 제목",
+                "bookAuthor": "책 저자",
+                "bookImage": "image url"
             },
             {
-                "id": 44,
-                "title": "제목입니당"
+                "diaryId": 3,
+                "diaryTitle": "다이어리 제목3",
+                "createdAt": "2021-07-14",
+                "bookTitle": "책 제목",
+                "bookAuthor": "책 저자",
+                "bookImage": "image url"
             }
         ]
     }
 }
 ```
-ㅤ
+
 
