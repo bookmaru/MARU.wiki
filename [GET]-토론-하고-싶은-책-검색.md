@@ -22,9 +22,10 @@
 | Parameter | 설명                           | 값                                   |
 | --------- | ------------------------------ | ------------------------------------ |
 | title     | 책 제목        | ex): 테스트 제목                              |
+| page     | 페이지 (default: 1)        | ex): 1, 2, 3                              |
 
 ```
-{base_url}/group/search?title=테스트제목
+{base_url}/group/search?title={테스트제목}&page={page number}
 ```
 
 #### ㅤ
