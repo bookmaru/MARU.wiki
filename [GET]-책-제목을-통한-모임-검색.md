@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /group/search | 토론 하고 싶은 책 검색 |
+| GET    | /group/search | 책 제목을 통한 모임 검색 |
 
 ![image](https://user-images.githubusercontent.com/37873745/129901912-b760e547-8aad-4331-aca9-2258c0a3abfd.png)
 
