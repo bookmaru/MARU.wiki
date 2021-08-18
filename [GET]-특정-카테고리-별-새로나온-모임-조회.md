@@ -1,10 +1,23 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /group/new/category/{category} | 특정 카테고리 별 새로나온 모임 조회 |
+| GET    | /group/new/specific-category | 특정 카테고리 별 새로나온 모임 조회 |
 
 <img width="334" alt="스크린샷 2021-08-02 오후 2 22 52" src="https://user-images.githubusercontent.com/45676906/127808157-e52ab2e8-c33f-48e4-a6b6-3f15456b21c7.png">
 
+<br> <br>
+
+###
+## QueryString 설명
+
+| Parameter | 설명                           | 값                                   |
+| --------- | ------------------------------ | ------------------------------------ |
+| category     | 카테고리        | ex): 그 외, 문학, 기술과학 등                              |
+| currentGroupCount     | 특정 카테고리의 현재까지의 데이터(모임) 개수 (paging 처리를 위해 필요)       | ex): 1, 2, 3 ...  |
+
+```
+{base_url}/group/new/specific-category?category={Category string}&currentGroupCount={countOfGroupData}
+```
 
 ### ㅤ
 ## Request Header
