@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /group/search | 토론 하고 싶은 책 검색 |
+| GET    | /book/search | 토론 하고 싶은 책 검색 |
 
 <img width="516" alt="스크린샷 2021-08-02 오후 3 01 21" src="https://user-images.githubusercontent.com/45676906/127811460-b2562293-8e42-4460-a8c8-30629719e46c.png">
 
@@ -25,7 +25,7 @@
 | page     | 페이지 (default: 1)        | ex): 1, 2, 3                              |
 
 ```
-{base_url}/group/search?title={테스트제목}&page={page number}
+{base_url}/book/search?title={테스트제목}&page={page number}
 ```
 
 #### ㅤ
