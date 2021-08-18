@@ -1,9 +1,10 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /book/search | 토론 하고 싶은 책 검색 |
+| GET    | /group/search | 토론 하고 싶은 책 검색 |
 
-<img width="516" alt="스크린샷 2021-08-02 오후 3 01 21" src="https://user-images.githubusercontent.com/45676906/127811460-b2562293-8e42-4460-a8c8-30629719e46c.png">
+![image](https://user-images.githubusercontent.com/37873745/129901912-b760e547-8aad-4331-aca9-2258c0a3abfd.png)
+
 
 ### ㅤ
 ## Request Header
@@ -22,10 +23,9 @@
 | Parameter | 설명                           | 값                                   |
 | --------- | ------------------------------ | ------------------------------------ |
 | title     | 책 제목        | ex): 테스트 제목                              |
-| page     | 페이지 (default: 1)        | ex): 1, 2, 3                              |
 
 ```
-{base_url}/book/search?title={테스트제목}&page={page number}
+{base_url}/group/search?title={테스트제목}
 ```
 
 #### ㅤ
