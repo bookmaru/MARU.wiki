@@ -129,5 +129,7 @@
 }
 ```
 
+- userCount, leaderScore, possibleIntroGroup은 현재 API에서는 사용되지 않는 값 
+
 
 
