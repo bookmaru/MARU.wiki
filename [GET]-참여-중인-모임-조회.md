@@ -27,94 +27,102 @@
     "data": {
         "groups": [
             {
-                "discussionGroupId": 1,
-                "description": "이것은 이런 책이에요! 1",
-                "createdAt": "2020-04-29",
-                "remainingDay": 10,
-                "title": "1야호",
-                "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
-                "author": "저자",
-                "nickname": "규니니"
-            },
-            {
-                "discussionGroupId": 15,
-                "description": "이것은 이런 책이에요! 11",
-                "createdAt": "2020-05-01",
-                "remainingDay": 10,
-                "title": "제목4",
-                "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
-                "author": "저5",
-                "nickname": "규니니"
-            },
-            {
-                "discussionGroupId": 39,
-                "description": "421412fdsafdfsf이거말야 이거거",
-                "createdAt": "2020-05-01",
-                "remainingDay": 2,
-                "title": "제목",
-                "image": "이미지주소",
-                "author": "저자",
-                "nickname": "규니니"
-            },
-            {
-                "discussionGroupId": 40,
-                "description": "421412fdsafdfsf이거말야 이거거",
-                "createdAt": "2020-05-29",
-                "remainingDay": 2,
-                "title": "제목",
-                "image": "이미지주소",
-                "author": "저자",
-                "nickname": "규니니"
-            },
-            {
-                "discussionGroupId": 42,
-                "description": "설명1111",
-                "createdAt": "2021-07-14",
-                "remainingDay": 0,
-                "title": "제목2",
-                "image": "https://www.naver.com!!",
-                "author": "하이",
-                "nickname": "규니니"
-            },
-            {
-                "discussionGroupId": 2,
-                "description": "이것은 이런 책이에요! 2",
-                "createdAt": "2020-04-30",
-                "remainingDay": 10,
-                "title": "1야호",
-                "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
-                "author": "저자",
-                "nickname": "규니니"
-            },
-            {
-                "discussionGroupId": 45,
-                "description": "설명1111",
-                "createdAt": "2021-07-18",
-                "remainingDay": 12,
-                "title": "1야호",
-                "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
-                "author": "저자",
-                "nickname": "규니니"
-            },
-            {
                 "discussionGroupId": 46,
                 "description": "설명1111",
                 "createdAt": "2021-07-18",
-                "remainingDay": 22,
+                "remainingDay": 6,
                 "title": "2야호",
                 "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
                 "author": "저자",
-                "nickname": "규니니"
+                "classes": "LEADER",
+                "nickname": "규니니",
+                "leaderScore": 0,
+                "userCount": 0,
+                "possibleIntoGroup": false
             },
             {
-                "discussionGroupId": 4,
-                "description": "이것은 이런 책이에요! 4",
-                "createdAt": "2020-05-02",
+                "discussionGroupId": 47,
+                "description": "테스트 토론방11",
+                "createdAt": "2021-07-18",
+                "remainingDay": 3,
+                "title": "테스트제목",
+                "image": "http://image.yes24.com/goods/85578606/XL",
+                "author": "테스트저자",
+                "classes": "LEADER",
+                "nickname": "규니니",
+                "leaderScore": 0,
+                "userCount": 0,
+                "possibleIntoGroup": false
+            },
+            {
+                "discussionGroupId": 49,
+                "description": "설명1111",
+                "createdAt": "2021-07-30",
                 "remainingDay": 10,
-                "title": "1야호",
-                "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
+                "title": "제목",
+                "image": "http://image.yes24.com/goods/93251092/XL",
                 "author": "저자",
-                "nickname": "규니니"
+                "classes": "LEADER",
+                "nickname": "규니니",
+                "leaderScore": 0,
+                "userCount": 0,
+                "possibleIntoGroup": false
+            },
+            {
+                "discussionGroupId": 50,
+                "description": "설명1111",
+                "createdAt": "2021-07-30",
+                "remainingDay": 10,
+                "title": "제목",
+                "image": "http://image.yes24.com/goods/93251092/XL",
+                "author": "저자",
+                "classes": "LEADER",
+                "nickname": "규니니",
+                "leaderScore": 0,
+                "userCount": 0,
+                "possibleIntoGroup": false
+            },
+            {
+                "discussionGroupId": 51,
+                "description": "프로그래밍에 관하여",
+                "createdAt": "2021-08-17",
+                "remainingDay": 28,
+                "title": "프로그래밍 잘하고 싶어요",
+                "image": "http://image.yes24.com/goods/103288393/XL",
+                "author": "김보배배배배",
+                "classes": "LEADER",
+                "nickname": "규니니",
+                "leaderScore": 0,
+                "userCount": 0,
+                "possibleIntoGroup": false
+            },
+            {
+                "discussionGroupId": 52,
+                "description": "프로그래밍에 관하여",
+                "createdAt": "2021-08-17",
+                "remainingDay": 28,
+                "title": "프로그래밍 잘하고 싶어요",
+                "image": "http://image.yes24.com/goods/103288393/XL",
+                "author": "김보배배배배",
+                "classes": "LEADER",
+                "nickname": "규니니",
+                "leaderScore": 0,
+                "userCount": 0,
+                "possibleIntoGroup": false
+            },
+            {
+                "discussionGroupId": 53,
+                "description": "프로그래밍에 관하여",
+                "createdAt": "2021-08-17",
+                "remainingDay": 28,
+                "title": "프로그래밍 잘하고 싶어요",
+                "image": "http://image.yes24.com/goods/103288393/XL",
+                "author": "김보배배배배",
+                "classes": "LEADER",
+                "nickname": "규니니",
+                "leaderScore": 0,
+                "userCount": 0,
+                "possibleIntoGroup": false
             }
         ]
     }
