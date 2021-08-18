@@ -26,17 +26,18 @@
     "status": 200,
     "data": {
         "groups": {
-            "discussionGroupId": 48,
-            "description": "테스트 토론방22",
-            "createdAt": "2021-07-18",
-            "remainingDay": -32,
-            "title": "테스트제목22",
-            "image": "이미지테스트 주소다!",
-            "author": "테스트저자22",
+            "discussionGroupId": 1,
+            "description": "이것은 이런 책이에요! 1",
+            "createdAt": "2020-04-29",
+            "remainingDay": -5,
+            "title": "1야호",
+            "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
+            "author": "저자",
+            "classes": null,
             "nickname": "규니",
             "leaderScore": 3,
-            "userCount": 2,
-            "possibleIntoGroup": true
+            "userCount": 1,
+            "possibleIntoGroup": false
         }
     }
 }
