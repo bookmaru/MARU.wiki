@@ -44,5 +44,4 @@
 ```
 
 - classes: 사용되지 않는 컬럼
-
-
+- possibleIntoGroup: 방에 참여 가능하면 true, 참여 못하면 false 
