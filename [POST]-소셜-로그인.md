@@ -3,7 +3,9 @@
 | ------ | ------------------------------------------- | --------- |
 | POST    | /social/login/{socialType}| 소셜 로그인 |
 
-<img width="224" alt="스크린샷 2021-08-02 오후 2 31 13" src="https://user-images.githubusercontent.com/45676906/127808845-62209e6d-46a5-4f71-a3f4-4ddb961765fe.png">
+- socialType: kakao, apple
+
+![스크린샷 2021-09-10 오후 9 09 11](https://user-images.githubusercontent.com/45676906/132851223-e9cfc12b-56a4-43e6-b3bc-4bb44e495cc2.png)
 
 
 ### ㅤ
