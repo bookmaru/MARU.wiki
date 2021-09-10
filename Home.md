@@ -1,5 +1,11 @@
 # API 명세서
 
+## `Login`
+
+- [소셜 로그인]()
+
+<br> <br>
+
 ## `Diary`
 
 - [독서 일기장 전체 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%8F%85%EC%84%9C-%EC%9D%BC%EA%B8%B0%EC%9E%A5-%EB%AA%A9%EB%A1%9D-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)
