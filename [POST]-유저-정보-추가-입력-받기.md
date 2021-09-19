@@ -1,12 +1,9 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| POST    | /social/login/{socialType}| 소셜 로그인 |
+| POST    | /signup | 유저 정보 추가 입력 받기 |
 
-- socialType: kakao, apple
-
-![스크린샷 2021-09-10 오후 9 09 11](https://user-images.githubusercontent.com/45676906/132851223-e9cfc12b-56a4-43e6-b3bc-4bb44e495cc2.png)
-
+![스크린샷 2021-09-19 오후 6 18 11](https://user-images.githubusercontent.com/45676906/133922141-24800b8d-6320-405f-80f9-53399e2ac7d3.png)
 
 ### ㅤ
 ## Request Header
