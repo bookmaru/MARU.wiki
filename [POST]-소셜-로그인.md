@@ -34,6 +34,7 @@
                 "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0NyIsImV4cCI6MTYzMzg2NzU0NH0.k57BUJ3Opyc3DsYk6sg49FXez5RP96GIKO3Cc0TAq_c",
                 "refreshTokenExpiredAt": "2021-10-10T12:05:44.000+00:00"
             },
+            "userId" : 42,
             "nickname": "규니",
             "profileUrl": "www.gyunny.com"
         }
