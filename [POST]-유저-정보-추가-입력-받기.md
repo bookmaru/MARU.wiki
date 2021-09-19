@@ -12,8 +12,7 @@
 
 ```json
 {
-    "Content-Type": "application/json",
-    "accessToken" : "Third Party Token"
+    "Content-Type": "application/json"
 }
 ```
 
