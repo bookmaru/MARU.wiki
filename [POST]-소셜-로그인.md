@@ -47,7 +47,7 @@
 
 ```json
 {
-    “status”:201,
+    “status”: 201,
     “data”: {
         “socialId”:“1906928657"
     }
