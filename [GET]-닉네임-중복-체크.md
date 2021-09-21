@@ -5,7 +5,8 @@
 
 <br>
 
-<img width="270" alt="스크린샷 2021-08-02 오후 12 58 43" src="https://user-images.githubusercontent.com/45676906/127802575-fb7935ce-20e0-403b-a8a3-423fdfbbbe07.png">
+![스크린샷 2021-09-19 오후 6 18 11](https://user-images.githubusercontent.com/45676906/133922141-24800b8d-6320-405f-80f9-53399e2ac7d3.png)
+
 
 
 ### ㅤ
