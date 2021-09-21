@@ -9,7 +9,7 @@
 
 
 ### ㅤ
-## Request Header
+## Response
 
 ```json
 {
