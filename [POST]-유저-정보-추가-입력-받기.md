@@ -56,18 +56,6 @@
 - nickname, profileUrl은 null로 응답이 감 => 회원가입이기에 사용자가 입력한 정보를 들고 사용하기!
 
 ###
-## 닉네임 중복
-
-```json
-{
-    "message": "중복된 Nickname 입니다",
-    "status": 400,
-    "errors": [],
-    "code": "U004"
-}
-```
-
-###
 ## 서버 에러
 
 ```json
