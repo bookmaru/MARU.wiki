@@ -4,6 +4,7 @@
 
 - [소셜 로그인](https://github.com/bookmaru/MARU/wiki/%5BPOST%5D-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 - [유저 추가 정보 입력 받기](https://github.com/bookmaru/MARU/wiki/%5BPOST%5D-%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%B6%94%EA%B0%80-%EC%9E%85%EB%A0%A5-%EB%B0%9B%EA%B8%B0)
+- [닉네임 중복 체크]()
 
 <br> <br>
 
