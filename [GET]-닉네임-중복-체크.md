@@ -45,6 +45,12 @@
 ## 서버 에러
 
 ```json
+{
+    "message": "Server Error",
+    "status": 500,
+    "errors": [],
+    "code": "Global004"
+}
 ```
 
 
