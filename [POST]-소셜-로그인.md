@@ -27,16 +27,19 @@
 {
     "status": 200,
     "data": {
-        "token": {
-            "tokenResponseDto": {
-                "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0NyIsImV4cCI6MTYzMzA3NTU0NH0.mI2VO1Hf-DQ1MLdmkipvUomrSePh2Hk72TelOznVvY4",
-                "accessTokenExpiredAt": "2021-10-01T08:05:44.000+00:00",
-                "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0NyIsImV4cCI6MTYzMzg2NzU0NH0.k57BUJ3Opyc3DsYk6sg49FXez5RP96GIKO3Cc0TAq_c",
-                "refreshTokenExpiredAt": "2021-10-10T12:05:44.000+00:00"
-            },
-            "userId" : 42,
-            "nickname": "규니",
-            "profileUrl": "www.gyunny.com"
+        "login": {
+            "userId": 47,
+            "nickname": "규니333",
+            "profileUrl": "www.gyunny.com",
+            "userGroupNumbers": [
+                3
+            ],
+            "tokens": {
+                "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0NyIsImV4cCI6MTYzNDA5MDMzN30.OpQ-23Q6mhwOzq016siZ0U1of5TjHhdMWzOGIuGMOg0",
+                "accessTokenExpiredAt": "2021-10-13T01:58:57.000+00:00",
+                "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0NyIsImV4cCI6MTYzNDg4MjMzN30.4NK-hCTiGzpAnU09pd1d-nE8_wLp8G1WDDINA1t0Cus",
+                "refreshTokenExpiredAt": "2021-10-22T05:58:57.000+00:00"
+            }
         }
     }
 }
