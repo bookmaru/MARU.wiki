@@ -45,6 +45,8 @@
 }
 ```
 
+- userGroupNumbers: 현재 유저가 참여하고 있는 모임의 group Idx 리스트
+
 ###
 ## 회원가입일 때
 
