@@ -27,7 +27,7 @@
 | page  | 페이지네이션 값 | ex): 1, 2, 3, 4 ...                            |
 
 ```
-{base_url}/group/book?isbn=12345&page=10
+{base_url}/group/book?isbn=12345&page=1
 ```
 
 #### ㅤ
