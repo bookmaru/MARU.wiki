@@ -1,5 +1,11 @@
 # API 명세서
 
+## `User`
+
+- [나의 프로필 조회]()
+
+<br> <br>
+
 ## `Login`
 
 - [소셜 로그인](https://github.com/bookmaru/MARU/wiki/%5BPOST%5D-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
