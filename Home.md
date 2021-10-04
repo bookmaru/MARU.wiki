@@ -2,7 +2,7 @@
 
 ## `User`
 
-- [나의 프로필 조회]()
+- [나의 프로필 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)
 
 <br> <br>
 
