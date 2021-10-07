@@ -48,75 +48,86 @@
                 "title": "(각종 영어시험에 필요한) 이펙티브어휘사전",
                 "author": "실용영어 연구팀 지음",
                 "imageUrl": "http://seoji.nl.go.kr/fu/ecip/dbfiles/CIP_FILES_TBL/2020/09/17/9788980997275.jpg",
-                "category": "어학"
+                "category": "어학",
+                "hasMyBookcase": false
             },
             {
                 "isbn": 9788956743998,
                 "title": "모어 이펙티브 C++",
                 "author": "스캇 마이어스 저 ;곽용재 편역",
                 "imageUrl": "",
-                "category": "그 외"
+                "category": "그 외",
+                "hasMyBookcase": false
             },
             {
                 "isbn": 9791162248638,
                 "title": "모어 이펙티브 C#",
                 "author": "저자 : 빌 와그너;역자 : 김완섭;",
                 "imageUrl": "",
-                "category": "그 외"
+                "category": "그 외",
+                "hasMyBookcase": false
             },
             {
                 "isbn": 9791162240892,
                 "title": "모어 이펙티브 C#",
                 "author": "빌 와그너 지음 ;김완섭 옮김",
                 "imageUrl": "",
-                "category": "그 외"
+                "category": "그 외",
+                "hasMyBookcase": false
             },
             {
                 "isbn": 9788945072078,
                 "title": "이펙티브 C++",
                 "author": "스콧 마이어스 지음;곽용재 옮김",
                 "imageUrl": "",
-                "category": "기술과학"
+                "category": "기술과학",
+                "hasMyBookcase": false
             },
             {
                 "isbn": 9791195444946,
                 "title": "이펙티브 C++",
                 "author": "곽용재",
                 "imageUrl": "",
-                "category": "기술과학"
+                "category": "기술과학",
+                "hasMyBookcase": false
             },
             {
                 "isbn": 9791162240038,
                 "title": "이펙티브 C#",
                 "author": "저지은이: 빌 와그너 ;옮긴이: 김명신",
                 "imageUrl": "",
-                "category": "그 외"
+                "category": "그 외",
+                "hasMyBookcase": false
             },
             {
                 "isbn": 9791162249888,
                 "title": "이펙티브 C#(3판)",
                 "author": "저자 : 빌 와그너;역자 : 김명신;",
                 "imageUrl": "",
-                "category": "그 외"
+                "category": "그 외",
+                "hasMyBookcase": false
             },
             {
                 "isbn": 8956743118,
                 "title": "이펙티브 STL",
                 "author": "Scott Meyers 저;곽용재 편역",
                 "imageUrl": "",
-                "category": "그 외"
+                "category": "그 외",
+                "hasMyBookcase": true
             },
             {
                 "isbn": 8980544596,
                 "title": "이펙티브 STL(Effective STL)",
                 "author": "곽용재 편역",
                 "imageUrl": "",
-                "category": "그 외"
+                "category": "그 외",
+                "hasMyBookcase": false
             }
         ]
     }
 }
 ```
 
+- hasMyBookcase: 나의 서재에 등록되어 있으면 true
 
 
