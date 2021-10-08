@@ -39,7 +39,7 @@
 | currentGroupCount     | [참고](https://github.com/bookmaru/MARU-SERVER/pull/119#discussion_r680305795)       | ex): 1                            |
 
 ```
-{base_url}/group/new/catagory/순수과학?currentGroupCount=1
+{base_url}/group/new/specific-category/순수과학?currentGroupCount=1
 ```
 
 
