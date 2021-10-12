@@ -25,15 +25,25 @@
     "status": 200,
     "data": {
         "diary": {
-            "diaryId": 1,
-            "diaryTitle": "다이어리 제목",
-            "content": "다이어리 내용",
-            "createdAt": "2021-07-14",
-            "bookTitle": "제목",
-            "bookAuthor": "저자",
-            "bookImage": "책 표지 image url",
-            "nickname": "유저 닉네임",
-            "profileImage": "유저 프로필 image url"
+            "diaryId": 56,
+            "diaryTitle": "123",
+            "content": "213",
+            "createdAt": "2021-10-03",
+            "bookTitle": "제목4",
+            "bookAuthor": "저5",
+            "bookImage": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
+            "nickname": "오준현",
+            "profileImage": "https://maru-s3.s3.ap-northeast-2.amazonaws.com/maru/49f0e662-eb2d-443c-8453-1c6372824ef8-memoji3.png"
+        },
+        "group": {
+            "discussionGroupId": 15,
+            "description": "이것은 이런 책이에요! 11",
+            "createdAt": "2020-05-01",
+            "remainingDay": 10,
+            "title": "제목4",
+            "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
+            "author": "저5",
+            "nickname": "규니니"
         }
     }
 }
