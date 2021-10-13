@@ -4,7 +4,8 @@
 
 <br>
 
-![image](![스크린샷 2021-10-12 오전 12 43 45](https://user-images.githubusercontent.com/45676906/137176044-a5bc9521-d8c3-49a3-8195-5c2a27719f3e.png)
+![스크린샷 2021-10-12 오전 12 43 45](https://user-images.githubusercontent.com/45676906/137176213-f3a8b76d-08f2-4ef3-80fd-e70b2e099dfd.png)
+
 
 ### ㅤ
 ## Request Header
