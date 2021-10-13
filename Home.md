@@ -38,7 +38,7 @@
 - [모임 참여 전 소개](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%AA%A8%EC%9E%84-%EC%B0%B8%EC%97%AC-%EC%A0%84-%EC%86%8C%EA%B0%9C)
 - [참여 중인 모임 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EC%B0%B8%EC%97%AC-%EC%A4%91%EC%9D%B8-%EB%AA%A8%EC%9E%84-%EC%A1%B0%ED%9A%8C)
 - [토론방 입장 전 퀴즈 정답 유무 체크](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%ED%86%A0%EB%A1%A0%EB%B0%A9-%ED%80%B4%EC%A6%88-%EC%A0%95%EB%8B%B5-3%EB%AC%B8%EC%A0%9C-%EC%9D%B4%EC%83%81(true),-%ED%80%B4%EC%A6%88-3%EB%AC%B8%EC%A0%9C-%EB%AF%B8%EB%A7%8C(false))
-- [현재 모임이 담아둔 모임에 있는지 없는지 체크]()
+- [현재 모임이 담아둔 모임에 있는지 없는지 체크](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%ED%98%84%EC%9E%AC-%EB%AA%A8%EC%9E%84%EC%9D%B4-%EB%8B%B4%EC%95%84%EB%91%94-%EB%AA%A8%EC%9E%84%EC%97%90-%EC%9E%88%EB%8A%94%EC%A7%80-%EC%97%86%EB%8A%94%EC%A7%80-%EC%B2%B4%ED%81%AC)
 
 <br> <br>
 
