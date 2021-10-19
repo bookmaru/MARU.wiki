@@ -32,7 +32,7 @@
                 "title": "1야호",
                 "author": "저자",
                 "description": "이것은 이런 책이에요! 1",
-                "userId": 1,
+                "leaderId": 1,
                 "nickname": "규니",
                 "leaderScore": 0,
                 "meLeader": false
@@ -43,7 +43,7 @@
                 "title": "제목",
                 "author": "저자",
                 "description": "421412fdsafdfsf이거말야 이거거",
-                "userId": 39,
+                "leaderId": 39,
                 "nickname": "규니니",
                 "leaderScore": 0,
                 "meLeader": true
@@ -54,7 +54,7 @@
                 "title": "1야호",
                 "author": "저자",
                 "description": "이것은 이런 책이에요! 2",
-                "userId": 2,
+                "leaderId": 2,
                 "nickname": "규니니",
                 "leaderScore": 3,
                 "meLeader": true
