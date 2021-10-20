@@ -18,6 +18,8 @@
 }
 ```
 
+<br> <br>
+
 ###
 ## QueryString 설명
 
@@ -29,6 +31,7 @@
 {base_url}/group/1/leader/1?score=4
 ```
 
+<br> <br>
 
 ###
 ## 로그인일 때
