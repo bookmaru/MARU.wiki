@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| POST    | /api/v2/group/{groupId}/leader/{leaderId}| 방장 점수 주기 |
+| POST    | /api/v2/group/{groupId}/leader/{leaderId}?score=4| 방장 점수 주기 |
 
 <br>
 
