@@ -33,7 +33,6 @@
 
 <br> <br>
 
-##
 ### < Success >
 ```json
 {
