@@ -1,6 +1,8 @@
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /api/v2/group/{groupId}/quiz/{isEnter} | 퀴즈 3문제 이상 맞았는지 유무 |
+| GET    | /api/v2/group/{groupId}/quiz/{isEnterGroup} | 퀴즈 3문제 이상 맞았는지 유무 |
+
+- isEnterGroup: boolean
 
 <br>
 
@@ -23,7 +25,7 @@
 {
     "status": 200,
     "data": {
-        "checkQuiz": true
+        "isEnterGroup": true
     }
 }
 ```
