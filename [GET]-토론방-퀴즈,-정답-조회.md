@@ -15,7 +15,7 @@
 {
     "status": 200,
     "data": {
-        "getQuiz": [
+        "quizAndAnswer": [
             {
                 "content": "quiz1",
                 "answer": "O"
