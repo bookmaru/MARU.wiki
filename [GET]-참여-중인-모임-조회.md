@@ -151,7 +151,7 @@
 }
 ```
 
-- nickname, userCount, leaderScore, `isFailedGroupQuiz`, `isFailedGroupQuiz`은 현재 API에서는 사용되지 않는 값 
+- nickname, userCount, leaderScore, `isFailedGroupQuiz`, `canJoinGroup`은 현재 API에서는 사용되지 않는 값 
 
 
 
