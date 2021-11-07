@@ -29,19 +29,21 @@
             "discussionGroupId": 1,
             "description": "이것은 이런 책이에요! 1",
             "createdAt": "2020-04-29",
-            "remainingDay": -5,
+            "remainingDay": -46,
             "title": "1야호",
             "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
             "author": "저자",
             "classes": null,
             "nickname": "규니",
             "leaderScore": 3,
-            "userCount": 1,
-            "possibleIntoGroup": false
+            "userCount": 7,
+            "isFailedGroupQuiz": false,
+            "canJoinGroup": false
         }
     }
 }
 ```
 
 - classes: 사용되지 않는 컬럼
-- possibleIntoGroup: 방에 참여 가능하면 true, 참여 못하면 false 
+- isFailedGroupQuiz: 퀴즈 실패한 적이 있으면 true, 실패한 적이 없으면 false
+- canJoinGroup: 방에 5명 미만이라 참여 가능하면 true, 참여 못하면 false 
