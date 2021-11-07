@@ -27,109 +27,131 @@
     "data": {
         "groups": [
             {
-                "discussionGroupId": 46,
-                "description": "설명1111",
-                "createdAt": "2021-07-18",
-                "remainingDay": 6,
-                "title": "2야호",
-                "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
-                "author": "저자",
-                "classes": "LEADER",
-                "nickname": "규니니",
-                "leaderScore": 0,
-                "userCount": 0,
-                "possibleIntoGroup": false
-            },
-            {
-                "discussionGroupId": 47,
-                "description": "테스트 토론방11",
-                "createdAt": "2021-07-18",
-                "remainingDay": 3,
-                "title": "테스트제목",
+                "discussionGroupId": 371,
+                "description": "토론방이다~!!",
+                "createdAt": "2021-10-10",
+                "remainingDay": 1,
+                "title": "정균",
                 "image": "http://image.yes24.com/goods/85578606/XL",
-                "author": "테스트저자",
+                "author": "규니",
                 "classes": "LEADER",
                 "nickname": "규니니",
                 "leaderScore": 0,
                 "userCount": 0,
-                "possibleIntoGroup": false
+                "isFailedGroupQuiz": false,
+                "canJoinGroup": false
             },
             {
-                "discussionGroupId": 49,
-                "description": "설명1111",
-                "createdAt": "2021-07-30",
-                "remainingDay": 10,
-                "title": "제목",
-                "image": "http://image.yes24.com/goods/93251092/XL",
-                "author": "저자",
+                "discussionGroupId": 372,
+                "description": "토론방이다~!!",
+                "createdAt": "2021-10-10",
+                "remainingDay": 1,
+                "title": "정균",
+                "image": "http://image.yes24.com/goods/85578606/XL",
+                "author": "규니",
                 "classes": "LEADER",
                 "nickname": "규니니",
                 "leaderScore": 0,
                 "userCount": 0,
-                "possibleIntoGroup": false
+                "isFailedGroupQuiz": false,
+                "canJoinGroup": false
             },
             {
-                "discussionGroupId": 50,
-                "description": "설명1111",
-                "createdAt": "2021-07-30",
-                "remainingDay": 10,
-                "title": "제목",
-                "image": "http://image.yes24.com/goods/93251092/XL",
-                "author": "저자",
+                "discussionGroupId": 378,
+                "description": "토론방임",
+                "createdAt": "2021-10-10",
+                "remainingDay": 1,
+                "title": "타이틀",
+                "image": "www.naver.com!!",
+                "author": "정균이",
                 "classes": "LEADER",
                 "nickname": "규니니",
                 "leaderScore": 0,
                 "userCount": 0,
-                "possibleIntoGroup": false
+                "isFailedGroupQuiz": false,
+                "canJoinGroup": false
             },
             {
-                "discussionGroupId": 51,
-                "description": "프로그래밍에 관하여",
-                "createdAt": "2021-08-17",
-                "remainingDay": 28,
-                "title": "프로그래밍 잘하고 싶어요",
-                "image": "http://image.yes24.com/goods/103288393/XL",
-                "author": "김보배배배배",
+                "discussionGroupId": 379,
+                "description": "토론방임",
+                "createdAt": "2021-10-10",
+                "remainingDay": 1,
+                "title": "타이틀",
+                "image": "www.naver.com!!",
+                "author": "정균이",
                 "classes": "LEADER",
                 "nickname": "규니니",
                 "leaderScore": 0,
                 "userCount": 0,
-                "possibleIntoGroup": false
+                "isFailedGroupQuiz": false,
+                "canJoinGroup": false
             },
             {
-                "discussionGroupId": 52,
-                "description": "프로그래밍에 관하여",
-                "createdAt": "2021-08-17",
-                "remainingDay": 28,
-                "title": "프로그래밍 잘하고 싶어요",
-                "image": "http://image.yes24.com/goods/103288393/XL",
-                "author": "김보배배배배",
+                "discussionGroupId": 381,
+                "description": "토론방이다~!!",
+                "createdAt": "2021-10-10",
+                "remainingDay": 1,
+                "title": "정균",
+                "image": "http://image.yes24.com/goods/85578606/XL",
+                "author": "규니",
                 "classes": "LEADER",
                 "nickname": "규니니",
                 "leaderScore": 0,
                 "userCount": 0,
-                "possibleIntoGroup": false
+                "isFailedGroupQuiz": false,
+                "canJoinGroup": false
             },
             {
-                "discussionGroupId": 53,
-                "description": "프로그래밍에 관하여",
-                "createdAt": "2021-08-17",
-                "remainingDay": 28,
-                "title": "프로그래밍 잘하고 싶어요",
-                "image": "http://image.yes24.com/goods/103288393/XL",
-                "author": "김보배배배배",
+                "discussionGroupId": 382,
+                "description": "토론방이다~!!",
+                "createdAt": "2021-10-10",
+                "remainingDay": 1,
+                "title": "정균",
+                "image": "http://image.yes24.com/goods/85578606/XL",
+                "author": "규니",
                 "classes": "LEADER",
                 "nickname": "규니니",
                 "leaderScore": 0,
                 "userCount": 0,
-                "possibleIntoGroup": false
+                "isFailedGroupQuiz": false,
+                "canJoinGroup": false
+            },
+            {
+                "discussionGroupId": 383,
+                "description": "토론방이다~!!",
+                "createdAt": "2021-10-10",
+                "remainingDay": 1,
+                "title": "정균",
+                "image": "http://image.yes24.com/goods/85578606/XL",
+                "author": "규니",
+                "classes": "LEADER",
+                "nickname": "규니니",
+                "leaderScore": 0,
+                "userCount": 0,
+                "isFailedGroupQuiz": false,
+                "canJoinGroup": false
+            },
+            {
+                "discussionGroupId": 386,
+                "description": "토론방이다~!!",
+                "createdAt": "2021-10-27",
+                "remainingDay": 18,
+                "title": "정균",
+                "image": "http://image.yes24.com/goods/85578606/XL",
+                "author": "규니",
+                "classes": "LEADER",
+                "nickname": "규니니",
+                "leaderScore": 0,
+                "userCount": 0,
+                "isFailedGroupQuiz": false,
+                "canJoinGroup": false
             }
         ]
     }
 }
 ```
 
-- nickname, userCount, leaderScore, possibleIntroGroup은 현재 API에서는 사용되지 않는 값 
+- nickname, userCount, leaderScore, `isFailedGroupQuiz`, `isFailedGroupQuiz`은 현재 API에서는 사용되지 않는 값 
 
 
 
