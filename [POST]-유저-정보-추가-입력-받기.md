@@ -41,7 +41,7 @@
 {
     "status": 201,
     "data": {
-        "token": {
+        "signup": {
             "tokenResponseDto": {
                 "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI2OCIsImV4cCI6MTYzMzg0MjM4NH0.32z2Rt3O4MbX_Y7wU4I8zNrn72JgjLckofC63e6PWAM",
                 "accessTokenExpiredAt": "2021-10-10T05:06:24.000+00:00",
