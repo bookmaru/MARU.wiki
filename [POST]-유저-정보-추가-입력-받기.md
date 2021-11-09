@@ -25,9 +25,12 @@
     "gender" : "남자",
     "birth": 1996,
     "socialType": "KAKAO",
-    "socialId": "12313123"
+    "socialId": "12313123",
+    "deviceToken": "Alarm Token"
 }
 ```
+
+- nickname, socialType, socialId, deviceToken 필수 값
 
 
 #### ㅤ
