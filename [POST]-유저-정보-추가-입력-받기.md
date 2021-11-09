@@ -43,7 +43,7 @@
     "data": {
         "signup": {
             "userId": 110,
-            "nickname": "규니,
+            "nickname": "규니",
             "profileUrl": "www.profile.url",
             "userGroupNumbers": null,
             "tokens": {
