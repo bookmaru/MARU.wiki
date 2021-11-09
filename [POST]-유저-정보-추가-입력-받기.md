@@ -42,15 +42,16 @@
     "status": 201,
     "data": {
         "signup": {
-            "tokenResponseDto": {
-                "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI2OCIsImV4cCI6MTYzMzg0MjM4NH0.32z2Rt3O4MbX_Y7wU4I8zNrn72JgjLckofC63e6PWAM",
-                "accessTokenExpiredAt": "2021-10-10T05:06:24.000+00:00",
-                "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI2OCIsImV4cCI6MTYzNDYzNDM4NH0.P6q-LJXpKU-SJo3Apep2jCeLlnmWMMfqB48bpyRN8bE",
-                "refreshTokenExpiredAt": "2021-10-19T09:06:24.000+00:00"
-            },
-            "userId": 68,
+            "userId": 110,
             "nickname": null,
-            "profileUrl": null
+            "profileUrl": null,
+            "userGroupNumbers": null,
+            "tokens": {
+                "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMTAiLCJleHAiOjE2MzgyNzkwNDZ9.VLAn4ues1R9X9vFDUMZFEnbA5FTF6MsXumKNUutPJII",
+                "accessTokenExpiredAt": "2021-11-30T13:30:46.000+00:00",
+                "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMTAiLCJleHAiOjE2MzkwNzEwNDZ9.XnbRoESQmKAcAtNQtFkSL6x2uRmYIognq-b-DxICJuU",
+                "refreshTokenExpiredAt": "2021-12-09T17:30:46.000+00:00"
+            }
         }
     }
 }
