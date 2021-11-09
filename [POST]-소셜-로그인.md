@@ -14,7 +14,8 @@
 ```json
 {
     "Content-Type": "application/json",
-    "accessToken" : "Third Party Token"
+    "accessToken" : "Third Party Token",
+    "deviceToken" : "Alarm Token"
 }
 ```
 
