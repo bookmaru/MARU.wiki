@@ -47,3 +47,4 @@
 - classes: 사용되지 않는 컬럼
 - isFailedGroupQuiz: 퀴즈 실패한 적이 있으면 true, 실패한 적이 없으면 false
 - canJoinGroup: 방에 5명 미만이라 참여 가능하면 true, 참여 못하면 false 
+- 즉, isFailedGroupQuiz: false, canJoinGroup: true 여야 방에 입장 가능합니다!
