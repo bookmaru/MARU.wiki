@@ -38,7 +38,7 @@
             "leaderScore": 3,
             "userCount": 7,
             "isFailedGroupQuiz": false,
-            "canJoinGroup": false
+            "canJoinGroup": true
         }
     }
 }
