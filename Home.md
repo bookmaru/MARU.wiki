@@ -59,4 +59,4 @@
 
 ## `Socket`
 
-- [채팅]()
+- [채팅 데이터 받아오기](https://github.com/bookmaru/MARU/wiki/%5BCHAT%5D-%EC%B1%84%ED%8C%85)
