@@ -42,15 +42,18 @@
     "status": 201,
     "data": {
         "signup": {
-            "userId": 110,
-            "nickname": "규니",
-            "profileUrl": "www.profile.url",
-            "userGroupNumbers": null,
+            "userId": 8,
+            "socialId": "123123123",
+            "nickname": "이발사11123",
+            "profileUrl": null,
+            "userGroupNumbers": [
+                1
+            ],
             "tokens": {
-                "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMTAiLCJleHAiOjE2MzgyNzkwNDZ9.VLAn4ues1R9X9vFDUMZFEnbA5FTF6MsXumKNUutPJII",
-                "accessTokenExpiredAt": "2021-11-30T13:30:46.000+00:00",
-                "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMTAiLCJleHAiOjE2MzkwNzEwNDZ9.XnbRoESQmKAcAtNQtFkSL6x2uRmYIognq-b-DxICJuU",
-                "refreshTokenExpiredAt": "2021-12-09T17:30:46.000+00:00"
+                "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI4IiwiZXhwIjoxNjQwMzM2NzY1fQ.5u6NKM87yds_fJlPdBVYN6AbkjAMzfN_VNfYPYk4Ahg",
+                "accessTokenExpiredAt": "2021-12-24T09:06:05.000+00:00",
+                "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI4IiwiZXhwIjoxNjQxMTI4NzY1fQ.mgrsjIHrVDwhYWPjFkHTOnz71MwUI_YrOnfIo-v0fGk",
+                "refreshTokenExpiredAt": "2022-01-02T13:06:05.000+00:00"
             }
         }
     }
