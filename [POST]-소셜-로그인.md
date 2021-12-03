@@ -57,7 +57,14 @@
 {
     "status": 201,
     "data": {
-        "socialId":"1906928657"
+        "socialId": {
+            "userId": null,
+            "socialId": "1674248491",
+            "nickname": null,
+            "profileUrl": null,
+            "userGroupNumbers": null,
+            "tokens": null
+        }
     }
 }
 ```
