@@ -33,7 +33,7 @@
 - [토론방 퀴즈, 정답 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%ED%86%A0%EB%A1%A0%EB%B0%A9-%ED%80%B4%EC%A6%88,-%EC%A0%95%EB%8B%B5-%EC%A1%B0%ED%9A%8C)
 - [지금 새로 나온 모임](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EC%A7%80%EA%B8%88-%EC%83%88%EB%A1%9C-%EB%82%98%EC%98%A8-%EB%AA%A8%EC%9E%84)
 - [특정 책의 모임 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%ED%8A%B9%EC%A0%95-%EC%B1%85%EC%9D%98-%EB%AA%A8%EC%9E%84-%EC%A1%B0%ED%9A%8C)
-- [독서 일기 작성 가능한 토로방 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%8F%85%EC%84%9C-%EC%9D%BC%EA%B8%B0-%EC%9E%91%EC%84%B1-%EA%B0%80%EB%8A%A5%ED%95%9C-%ED%86%A0%EB%A1%A0%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
+- [독서 일기 작성 가능한 토론방 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%8F%85%EC%84%9C-%EC%9D%BC%EA%B8%B0-%EC%9E%91%EC%84%B1-%EA%B0%80%EB%8A%A5%ED%95%9C-%ED%86%A0%EB%A1%A0%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
 - [모든 카테고리 별 새로나온 모임 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%AA%A8%EB%93%A0-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%B3%84-%EC%83%88%EB%A1%9C-%EB%82%98%EC%98%A8-%EB%AA%A8%EC%9E%84-%EC%A1%B0%ED%9A%8C)
 - [특정 카테고리 별 새로나온 모임 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%ED%8A%B9%EC%A0%95-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%B3%84-%EC%83%88%EB%A1%9C%EB%82%98%EC%98%A8-%EB%AA%A8%EC%9E%84-%EC%A1%B0%ED%9A%8C)
 - [모임 참여 전 소개](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%AA%A8%EC%9E%84-%EC%B0%B8%EC%97%AC-%EC%A0%84-%EC%86%8C%EA%B0%9C)
