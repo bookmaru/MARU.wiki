@@ -4,7 +4,7 @@
 
 - [나의 프로필 조회](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)
 - [방장 점수 주기](https://github.com/bookmaru/MARU/wiki/%5BPOST%5D-%EB%B0%A9%EC%9E%A5-%EC%A0%90%EC%88%98-%EC%A3%BC%EA%B8%B0)
-- [내가 만든 그룹 조회하기]()
+- [내가 만든 그룹 조회하기](https://github.com/bookmaru/MARU/wiki/%5BGET%5D-%EB%82%B4%EA%B0%80-%EB%A7%8C%EB%93%A0-%EA%B7%B8%EB%A3%B9-%EC%A1%B0%ED%9A%8C)
 
 <br> <br>
 
