@@ -26,19 +26,20 @@
     "status": 200,
     "data": {
         "groups": {
-            "discussionGroupId": 1,
-            "description": "이것은 이런 책이에요! 1",
-            "createdAt": "2020-04-29",
-            "remainingDay": -46,
-            "title": "1야호",
-            "image": "http://image.yes24.com/momo/TopCate753/MidCate008/75277681.jpg",
-            "author": "저자",
+            "discussionGroupId": 404,
+            "description": "해리포터 벌써 20주년 호그와트 입학초대장 아직도 기다리는중",
+            "createdAt": "2022-01-10",
+            "remainingDay": 4,
+            "title": "해리포터와 마법사의 돌",
+            "image": "",
+            "author": "조앤 K. 롤링 지음;김혜원 옮김",
             "classes": null,
-            "nickname": "규니",
-            "leaderScore": 3,
-            "userCount": 7,
+            "nickname": "김호세넥스트레벨",
+            "leaderScore": 0,
+            "userCount": 2,
             "isFailedGroupQuiz": false,
-            "canJoinGroup": true
+            "canJoinGroup": true,
+            "isParticipated": false
         }
     }
 }
